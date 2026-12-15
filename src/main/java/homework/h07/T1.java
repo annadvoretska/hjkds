@@ -1,7 +1,7 @@
 package homework.h07;
 import java.util.*;
 //base
-// link
+// https://leetcode.com/problems/fizz-buzz/
 
 public class T1 {
   public List<String> fizzBuzz(int n) {
