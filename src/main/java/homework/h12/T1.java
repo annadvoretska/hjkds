@@ -1,4 +1,4 @@
-package homework.h12
+package homework.h12;
 
 //
 //
