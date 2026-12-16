@@ -1,4 +1,4 @@
-package homework.h11
+package homework.h11;
 
 //base
 //https://leetcode.com/problems/missing-number/
