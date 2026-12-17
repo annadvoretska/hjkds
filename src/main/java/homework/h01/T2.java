@@ -4,6 +4,6 @@ package homework.h01;
 // https://leetcode.com/problems/a-number-after-a-double-reversal/
 public class T2 {
   public boolean isSameAfterReversals(int num) {
-        return num == 0 || num % 10 != 0;
-    }
+    return num == 0 || num % 10 != 0;
+  }
 }

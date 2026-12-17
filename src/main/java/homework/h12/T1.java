@@ -1,20 +1,22 @@
 package homework.h12;
 
-//base
-//https://leetcode.com/problems/height-checker/description/
+// base
+// https://leetcode.com/problems/height-checker/description/
 import java.util.Arrays;
+
 public class T1 {
-   public int heightChecker(int[] heights) {
-        int[] expected = heights.clone();
-        Arrays.sort(expected);
+  public int heightChecker(int[] heights) {
+    int[] expected = heights.clone();
+    Arrays.sort(expected);
 
-        int count = 0;
+    int count = 0;
 
-        for (int i = 0; i < heights.length; i++) {
-            if (heights[i] != expected[i]) {
-                count++;
-            }
-        }
+    for (int i = 0; i < heights.length; i++) {
+      if (heights[i] != expected[i]) {
+        count++;
+      }
+    }
 
-        return count;
+    return count;
+  }
 }

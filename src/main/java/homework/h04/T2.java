@@ -4,15 +4,15 @@ package homework.h04;
 // https://leetcode.com/problems/number-complement/
 public class T2 {
   public int findComplement(int num) {
-        int bits = 0;
-        int temp = num;
-       
-        while (temp > 0) {
-            bits++;
-            temp = temp >> 1;
-        }
-        
-        int mask = (1 << bits) - 1;
-        return num ^ mask;
+    int bits = 0;
+    int temp = num;
+
+    while (temp > 0) {
+      bits++;
+      temp = temp >> 1;
     }
+
+    int mask = (1 << bits) - 1;
+    return num ^ mask;
+  }
 }
